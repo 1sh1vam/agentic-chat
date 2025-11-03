@@ -1,0 +1,40 @@
+{
+  "name": "agentic-llm",
+  "version": "1.0.0",
+  "main": "dist/src/server.js",
+  "scripts": {
+    "dev": "ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/src/server.js",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "express",
+    "langchain",
+    "groq",
+    "agentic",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Express.js server with LangChain agents using GROQ for agentic AI responses",
+  "dependencies": {
+    "@langchain/community": "^1.0.0",
+    "@langchain/core": "^1.0.2",
+    "@langchain/groq": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "duck-duck-scrape": "^2.2.7",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.0",
+    "langchain": "^1.0.2",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.9.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
